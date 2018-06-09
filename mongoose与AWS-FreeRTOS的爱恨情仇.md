@@ -10,4 +10,7 @@ mongoose支持nxp LPC4008，AWS不支持，支持的是nxp LPC54018。
 ### STM32L475E
 这个板子AWS支持但是mongoose不支持
 ### ESP8266可以支持mongoose
+该板还支持arduino编程，成功建立httpserver。
+
+该板还支持nodeMCU,可用lua脚本编程。
 ### ES32支持mongoose的OS
