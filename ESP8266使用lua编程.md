@@ -13,3 +13,5 @@
 > wifi.sta.config(station_cfg)
 ```
 nodemcu还开源不开源了，这个值得讨论。
+
+ESPlorer也不能用，用luaLoader
